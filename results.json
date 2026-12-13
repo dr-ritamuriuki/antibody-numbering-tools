@@ -1,0 +1,12 @@
+{
+  "panel_size": 120,
+  "all_residues_numbered": true,
+  "domains_with_warnings": 0,
+  "vhh_classification_accuracy": 0.85,
+  "vhh_missed_because_humanised": 18,
+  "vh_called_vhh": 0,
+  "median_cdr3_vh": 11.0,
+  "median_cdr3_vhh": 16.0,
+  "mean_framework_identity": 0.9738,
+  "germline_calls_confident": 42
+}
